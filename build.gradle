@@ -52,8 +52,8 @@ dependencies {
     // Curios API - accessory slots
     implementation 'curios:curios-forge:5.4.0+1.20.1'
 
-    // JEI - recipe viewing (from Maven Central / blamejared)
-    implementation 'mezz.jei:jei:1.20.1-15.2.0.27'
+    // JEI - recipe viewing (CORRECT coordinate: 15.2.0.27, NOT 1.20.1-15.2.0.27)
+    implementation 'mezz.jei:jei:15.2.0.27'
 
     // Patchouli - guide books (from neoforged)
     implementation 'vazkii:patchouli:1.20.1-79-FORGE'
@@ -61,7 +61,7 @@ dependencies {
     // Architectury - cross-platform utilities (from neoforged)
     implementation 'dev.architectury:architectury:9.1.12-forge'
 
-    // Cloth Config - config screens (from neoforged)
+    // Cloth Config - config screens (from neoforged/blamejared)
     implementation 'me.shedaniel:cloth-config:11.1.106-forge'
 
     // Testing
