@@ -90,3 +90,21 @@ tasks.named('jar') {
 tasks.withType(JavaCompile) {
     options.encoding = 'UTF-8'
 }
+
+// Force correct dependency versions
+configurations.all {
+    resolutionStrategy {
+        // Force correct JEI version (15.2.0.27, NOT 1.20.1-15.2.0.27)
+        force 'mezz.jei:jei:15.2.0.27'
+        // Force Curios version
+        force 'curios:curios-forge:5.4.0+1.20.1'
+        // Force GeckoLib version
+        force 'software.bernie.geckolib:geckolib-forge-1.20.1:4.2.4'
+        // Force Patchouli version
+        force 'vazkii:patchouli:1.20.1-79-FORGE'
+        // Force Architectury version
+        force 'dev.architectury:architectury:9.1.12-forge'
+        // Force Cloth Config version
+        force 'me.shedaniel:cloth-config:11.1.106-forge'
+    }
+}
