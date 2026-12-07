@@ -1,0 +1,178 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.spirit_beast",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [0, 1, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0],
+          "cubes": [],
+          "children": ["body", "head", "tail", "front_left_leg", "front_right_leg", "back_left_leg", "back_right_leg"]
+        },
+        {
+          "name": "body",
+          "parent": "root",
+          "pivot": [0, 12, 0],
+          "cubes": [
+            {
+              "origin": [-6, -8, -10],
+              "size": [12, 16, 20],
+              "uv": [0, 0],
+              "inflate": 0
+            }
+          ],
+          "children": []
+        },
+        {
+          "name": "head",
+          "parent": "root",
+          "pivot": [0, 14, -10],
+          "cubes": [
+            {
+              "origin": [-4, -4, -10],
+              "size": [8, 8, 10],
+              "uv": [0, 36],
+              "inflate": 0
+            },
+            {
+              "origin": [-3, -2, -16],
+              "size": [6, 4, 6],
+              "uv": [52, 36],
+              "inflate": 0
+            }
+          ],
+          "children": ["left_ear", "right_ear", "horn"]
+        },
+        {
+          "name": "left_ear",
+          "parent": "head",
+          "pivot": [-3, -4, -5],
+          "cubes": [
+            {
+              "origin": [-3, -4, -2],
+              "size": [3, 4, 2],
+              "uv": [0, 54],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "right_ear",
+          "parent": "head",
+          "pivot": [3, -4, -5],
+          "cubes": [
+            {
+              "origin": [0, -4, -2],
+              "size": [3, 4, 2],
+              "uv": [10, 54],
+              "inflate": 0,
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "horn",
+          "parent": "head",
+          "pivot": [0, -4, -5],
+          "cubes": [
+            {
+              "origin": [-1, -6, -3],
+              "size": [2, 6, 2],
+              "uv": [20, 54],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "tail",
+          "parent": "root",
+          "pivot": [0, 12, 10],
+          "cubes": [
+            {
+              "origin": [-1.5, -1.5, 0],
+              "size": [3, 3, 15],
+              "uv": [64, 0],
+              "inflate": 0
+            }
+          ],
+          "children": ["tail_tip"]
+        },
+        {
+          "name": "tail_tip",
+          "parent": "tail",
+          "pivot": [0, 0, 15],
+          "cubes": [
+            {
+              "origin": [-2, -2, 0],
+              "size": [4, 4, 5],
+              "uv": [76, 0],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "front_left_leg",
+          "parent": "root",
+          "pivot": [-4, 16, -6],
+          "cubes": [
+            {
+              "origin": [-2, 0, -2],
+              "size": [4, 12, 4],
+              "uv": [0, 64],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "front_right_leg",
+          "parent": "root",
+          "pivot": [4, 16, -6],
+          "cubes": [
+            {
+              "origin": [-2, 0, -2],
+              "size": [4, 12, 4],
+              "uv": [16, 64],
+              "inflate": 0,
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "back_left_leg",
+          "parent": "root",
+          "pivot": [-4, 16, 8],
+          "cubes": [
+            {
+              "origin": [-2, 0, -2],
+              "size": [4, 12, 4],
+              "uv": [32, 64],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "back_right_leg",
+          "parent": "root",
+          "pivot": [4, 16, 8],
+          "cubes": [
+            {
+              "origin": [-2, 0, -2],
+              "size": [4, 12, 4],
+              "uv": [48, 64],
+              "inflate": 0,
+              "mirror": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

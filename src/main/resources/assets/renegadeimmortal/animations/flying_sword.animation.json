@@ -1,0 +1,87 @@
+{
+  "format_version": "1.10.0",
+  "animations": {
+    "animation.flying_sword.idle": {
+      "loop": true,
+      "bones": {
+        "blade": {
+          "rotation": [0, "math.sin(query.life_time * 100) * 180", 0],
+          "position": [0, "math.sin(query.life_time * 80) * 0.1", 0]
+        },
+        "rune_1": {
+          "rotation": [0, "query.life_time * -360", 0],
+          "scale": ["math.sin(query.life_time * 200) * 0.2 + 1", "math.sin(query.life_time * 200) * 0.2 + 1", "math.sin(query.life_time * 200) * 0.2 + 1"]
+        },
+        "rune_2": {
+          "rotation": [0, "query.life_time * -360 + 120", 0],
+          "scale": ["math.sin(query.life_time * 200 + 120) * 0.2 + 1", "math.sin(query.life_time * 200 + 120) * 0.2 + 1", "math.sin(query.life_time * 200 + 120) * 0.2 + 1"]
+        },
+        "rune_3": {
+          "rotation": [0, "query.life_time * -360 + 240", 0],
+          "scale": ["math.sin(query.life_time * 200 + 240) * 0.2 + 1", "math.sin(query.life_time * 200 + 240) * 0.2 + 1", "math.sin(query.life_time * 200 + 240) * 0.2 + 1"]
+        },
+        "glow_effect": {
+          "scale": ["math.sin(query.life_time * 300) * 0.3 + 1", "math.sin(query.life_time * 300) * 0.3 + 1", "math.sin(query.life_time * 300) * 0.3 + 1"]
+        }
+      }
+    },
+    "animation.flying_sword.fly": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": [0, "math.sin(query.life_time * 200) * 5", "math.sin(query.life_time * 200) * 3"]
+        },
+        "blade": {
+          "rotation": [0, "query.life_time * 720", 0]
+        },
+        "rune_1": {
+          "rotation": [0, "query.life_time * -720", 0]
+        },
+        "rune_2": {
+          "rotation": [0, "query.life_time * -720 + 120", 0]
+        },
+        "rune_3": {
+          "rotation": [0, "query.life_time * -720 + 240", 0]
+        },
+        "glow_effect": {
+          "scale": [1.5, 1.5, 1.5]
+        }
+      }
+    },
+    "animation.flying_sword.attack": {
+      "loop": false,
+      "bones": {
+        "root": {
+          "position": ["0:0,0,0", "5:0,0,2", "10:0,0,-1", "15:0,0,0"],
+          "rotation": ["0:0,0,0", "5:10,0,0", "10:-20,0,0", "15:0,0,0"]
+        },
+        "blade": {
+          "rotation": ["0:0,0,0", "5:0,360,0", "10:0,720,0", "15:0,0,0"]
+        }
+      }
+    },
+    "animation.flying_sword.returning": {
+      "loop": true,
+      "bones": {
+        "root": {
+          "rotation": ["math.sin(query.life_time * 400) * 10", 0, 0]
+        },
+        "blade": {
+          "rotation": [0, "query.life_time * -1080", 0]
+        },
+        "glow_effect": {
+          "scale": [2, 2, 2]
+        }
+      }
+    },
+    "animation.flying_sword.sheath": {
+      "loop": false,
+      "bones": {
+        "root": {
+          "position": ["0:0,0,0", "20:0,-10,0"],
+          "rotation": ["0:0,0,0", "20:90,0,0"]
+        }
+      }
+    }
+  }
+}

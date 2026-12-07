@@ -1,0 +1,111 @@
+{
+  "itemGroup.renegadeimmortal.cultivation": "Cultivation",
+  "itemGroup.renegadeimmortal.spells": "Spells & Techniques",
+
+  "realm.renegadeimmortal.mortal": "Mortal",
+  "realm.renegadeimmortal.qi_condensation": "Qi Condensation",
+  "realm.renegadeimmortal.foundation_establishment": "Foundation Establishment",
+  "realm.renegadeimmortal.core_formation": "Core Formation",
+  "realm.renegadeimmortal.nascent_soul": "Nascent Soul",
+  "realm.renegadeimmortal.spirit_severing": "Spirit Severing",
+  "realm.renegadeimmortal.ascension": "Ascension",
+
+  "stage.renegadeimmortal.stage_1": "Initial",
+  "stage.renegadeimmortal.stage_2": "Early",
+  "stage.renegadeimmortal.stage_3": "Middle",
+  "stage.renegadeimmortal.stage_4": "Late",
+  "stage.renegadeimmortal.stage_5": "Peak",
+  "stage.renegadeimmortal.stage_6": "Pseudo-Core/Nascent",
+  "stage.renegadeimmortal.stage_7": "Half-Step",
+  "stage.renegadeimmortal.stage_8": "Quasi",
+  "stage.renegadeimmortal.stage_9": "True",
+  "stage.renegadeimmortal.stage_10": "Grand Completion",
+  "stage.renegadeimmortal.stage_11": "Perfection",
+  "stage.renegadeimmortal.stage_12": "Transcendent",
+  "stage.renegadeimmortal.stage_13": "Breakthrough Ready",
+
+  "cultivation.renegadeimmortal.breakthrough.success": "Breakthrough successful! You have advanced to the next stage!",
+  "cultivation.renegadeimmortal.breakthrough.failed": "Breakthrough failed! You've suffered Qi deviation and heart demons arise.",
+  "cultivation.renegadeimmortal.ascension.success": "The heavens tremble as you ascend to immortality!",
+
+  "cultivation.renegadeimmortal.technique.levelup": "Your mastery of %s has reached level %d!",
+
+  "spell.renegadeimmortal.cannot_cast.realm": "Your cultivation realm is too low to cast this spell.",
+  "spell.renegadeimmortal.cannot_cast.qi": "Insufficient Qi to cast this spell.",
+  "spell.renegadeimmortal.cannot_cast.cooldown": "This spell is on cooldown.",
+  "spell.renegadeimmortal.level": "Level: %d",
+  "spell.renegadeimmortal.qi_cost": "Qi Cost: %d",
+  "spell.renegadeimmortal.cooldown": "Cooldown: %.1fs",
+  "spell.renegadeimmortal.required_realm": "Required Realm: Tier %d",
+  "spell.renegadeimmortal.category": "Category: %s",
+  "spell.renegadeimmortal.use": "Right-click to cast",
+
+  "spell.renegadeimmortal.restriction.name": "Restriction",
+  "spell.renegadeimmortal.restriction.desc": "Wang Lin's signature technique. Seals space, binds enemies, and creates restriction fields.",
+
+  "spell.renegadeimmortal.call_wind.name": "Call the Wind",
+  "spell.renegadeimmortal.call_wind.desc": "Summons powerful winds to blow away enemies and manipulate the battlefield.",
+
+  "spell.renegadeimmortal.summon_rain.name": "Summon the Rain",
+  "spell.renegadeimmortal.summon_rain.desc": "Calls forth healing rain for allies and damaging storms for foes.",
+
+  "spell.renegadeimmortal.finger_of_death.name": "Finger of Death",
+  "spell.renegadeimmortal.finger_of_death.desc": "A single finger strike that channels death qi, dealing % max health damage.",
+
+  "spell.renegadeimmortal.karma.name": "Karma",
+  "spell.renegadeimmortal.karma.desc": "Manipulates cause and effect. Punishes those with negative karma, rewards positive.",
+
+  "spell.renegadeimmortal.time_stop.name": "Time Stop",
+  "spell.renegadeimmortal.time_stop.desc": "Freezes time in an area. Channel to maintain. Consumes Qi per second.",
+
+  "spell.renegadeimmortal.finger_of_death.soul_absorbed": "Absorbed %d soul power from the fallen.",
+
+  "spell.renegadeimmortal.karma.positive": "Karma resolves favorably! Dealt %d damage to target.",
+  "spell.renegadeimmortal.karma.negative": "Karma backlashes! You suffer %d damage.",
+  "spell.renegadeimmortal.karma.established": "Karma thread established: %s.",
+
+  "item.renegadeimmortal.spirit_stone.tooltip": "Contains %d Qi. Right-click to absorb.",
+  "item.renegadeimmortal.spirit_stone.use": "Absorb Qi",
+  "item.renegadeimmortal.spirit_stone.absorbed": "Absorbed %d Qi from Spirit Stone.",
+
+  "item.renegadeimmortal.cultivation_manual.name": "%s Cultivation Manual",
+  "item.renegadeimmortal.cultivation_manual.realm": "Teaches: %s",
+  "item.renegadeimmortal.cultivation_manual.comprehension": "Grants: %d Comprehension",
+  "item.renegadeimmortal.cultivation_manual.requirement": "Requires: %s",
+  "item.renegadeimmortal.cultivation_manual.studied": "Studied the %s manual. Gained comprehension.",
+  "item.renegadeimmortal.cultivation_manual.already_known": "You have already mastered this realm.",
+  "item.renegadeimmortal.cultivation_manual.too_advanced": "This manual is too profound for your current cultivation.",
+
+  "block.renegadeimmortal.meditation_mat.started": "Entered meditation state. Qi regeneration increased.",
+  "block.renegadeimmortal.meditation_mat.stopped": "Exited meditation state.",
+
+  "block.renegadeimmortal.spirit_gathering_array.activated": "Spirit Gathering Array activated.",
+  "block.renegadeimmortal.spirit_gathering_array.deactivated": "Spirit Gathering Array deactivated.",
+
+  "block.renegadeimmortal.formation_flag.type_0": "Formation Type: None",
+  "block.renegadeimmortal.formation_flag.type_1": "Formation Type: Spirit Gathering",
+  "block.renegadeimmortal.formation_flag.type_2": "Formation Type: Defensive",
+  "block.renegadeimmortal.formation_flag.type_3": "Formation Type: Trapping",
+  "block.renegadeimmortal.formation_flag.type_4": "Formation Type: Teleportation",
+  "block.renegadeimmortal.formation_flag.link_start": "Right-click another flag to link.",
+  "block.renegadeimmortal.formation_flag.link_cancel": "Linking cancelled.",
+
+  "block.renegadeimmortal.cultivation_chamber": "Cultivation Chamber",
+  "block.renegadeimmortal.cultivation_chamber.enter": "Entered cultivation chamber. Meditation efficiency increased.",
+  "block.renegadeimmortal.cultivation_chamber.occupied": "This chamber is occupied.",
+
+  "tribulation.renegadeimmortal.complete": "Heavenly Tribulation overcome! The heavens acknowledge your defiance.",
+
+  "key.renegadeimmortal.meditation": "Toggle Meditation",
+  "key.renegadeimmortal.breakthrough": "Attempt Breakthrough",
+  "key.renegadeimmortal.cultivation_menu": "Open Cultivation Menu",
+  "key.categories.renegadeimmortal.cultivation": "Renegade Immortal - Cultivation",
+
+  "screen.renegadeimmortal.cultivation": "Cultivation",
+
+  "cultivation.renegadeimmortal.comprehension": "Comprehension: %d",
+  "cultivation.renegadeimmortal.heart_demon": "Heart Demon Level: %d",
+  "cultivation.renegadeimmortal.karma": "Karma: %d",
+  "cultivation.renegadeimmortal.tribulations": "Tribulations Survived: %d",
+  "cultivation.renegadeimmortal.techniques": "Mastered Techniques:"
+}

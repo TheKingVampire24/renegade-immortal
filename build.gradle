@@ -1,0 +1,92 @@
+plugins {
+    id 'net.minecraftforge.gradle' version '6.0.+'
+    id 'java'
+    id 'eclipse'
+}
+
+group = 'com.renegadeimmortal'
+version = '1.0.0-SNAPSHOT'
+archivesBaseName = 'renegade-immortal'
+
+repositories {
+    mavenCentral()
+    maven { url 'https://maven.minecraftforge.net' }
+    maven { url 'https://maven.neoforged.net/releases' }
+    maven { url 'https://maven.theillusivec4.top/' }          // Curios
+    maven { url 'https://maven.blamejared.com/' }             // JEI, Architectury, Cloth Config
+    maven { url 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/' }  // GeckoLib
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+minecraft {
+    mappingChannel = 'official'
+    mappingVersion = '1.20.1'
+    accessTransformer = file('src/main/resources/META-INF/accesstransformer.cfg')
+    runs {
+        client {
+            workingDirectory project.file('run')
+            property 'forge.enabledGameTest', 'true'
+        }
+        server {
+            workingDirectory project.file('run')
+            property 'forge.enabledGameTest', 'true'
+        }
+        data {
+            workingDirectory project.file('run')
+            property 'forge.enabledGameTest', 'true'
+        }
+    }
+}
+
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.2.0'
+
+    // GeckoLib - from Cloudsmith
+    implementation 'software.bernie.geckolib:geckolib-forge-1.20.1:4.2.4'
+
+    // Curios API - accessory slots
+    implementation 'curios:curios-forge:5.4.0+1.20.1'
+
+    // JEI - recipe viewing (from Maven Central / blamejared)
+    implementation 'mezz.jei:jei:1.20.1-15.2.0.27'
+
+    // Patchouli - guide books (from neoforged)
+    implementation 'vazkii:patchouli:1.20.1-79-FORGE'
+
+    // Architectury - cross-platform utilities (from neoforged)
+    implementation 'dev.architectury:architectury:9.1.12-forge'
+
+    // Cloth Config - config screens (from neoforged)
+    implementation 'me.shedaniel:cloth-config:11.1.106-forge'
+
+    // Testing
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.0'
+    testImplementation 'org.mockito:mockito-core:5.5.0'
+}
+
+jar {
+    manifest {
+        attributes([
+            'Implementation-Title': 'Renegade Immortal',
+            'Implementation-Version': version,
+            'Implementation-Vendor': 'Renegade Immortal Mod Team',
+            'Mod-ID': 'renegadeimmortal',
+            'Mod-Name': 'Renegade Immortal',
+            'Mod-Version': version
+        ])
+    }
+}
+
+tasks.named('jar') {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// Force UTF-8 encoding for compilation
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}

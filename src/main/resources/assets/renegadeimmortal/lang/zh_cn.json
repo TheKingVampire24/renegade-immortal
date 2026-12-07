@@ -1,0 +1,111 @@
+{
+  "itemGroup.renegadeimmortal.cultivation": "修仙",
+  "itemGroup.renegadeimmortal.spells": "神通术法",
+
+  "realm.renegadeimmortal.mortal": "凡人",
+  "realm.renegadeimmortal.qi_condensation": "炼气期",
+  "realm.renegadeimmortal.foundation_establishment": "筑基期",
+  "realm.renegadeimmortal.core_formation": "结丹期",
+  "realm.renegadeimmortal.nascent_soul": "元婴期",
+  "realm.renegadeimmortal.spirit_severing": "化神期",
+  "realm.renegadeimmortal.ascension": "飞升",
+
+  "stage.renegadeimmortal.stage_1": "初期",
+  "stage.renegadeimmortal.stage_2": "前期",
+  "stage.renegadeimmortal.stage_3": "中期",
+  "stage.renegadeimmortal.stage_4": "后期",
+  "stage.renegadeimmortal.stage_5": "巅峰",
+  "stage.renegadeimmortal.stage_6": "假丹/假婴",
+  "stage.renegadeimmortal.stage_7": "半步",
+  "stage.renegadeimmortal.stage_8": "准",
+  "stage.renegadeimmortal.stage_9": "真",
+  "stage.renegadeimmortal.stage_10": "大成",
+  "stage.renegadeimmortal.stage_11": "圆满",
+  "stage.renegadeimmortal.stage_12": "超脱",
+  "stage.renegadeimmortal.stage_13": "破境",
+
+  "cultivation.renegadeimmortal.breakthrough.success": "破境成功！你已晋升至更高境界！",
+  "cultivation.renegadeimmortal.breakthrough.failed": "破境失败！走火入魔，心魔滋生。",
+  "cultivation.renegadeimmortal.ascension.success": "天地震动，汝已飞升成仙！",
+
+  "cultivation.renegadeimmortal.technique.levelup": "汝对%s的领悟已达第%d层！",
+
+  "spell.renegadeimmortal.cannot_cast.realm": "修为境界不足，无法施展此术。",
+  "spell.renegadeimmortal.cannot_cast.qi": "灵气不足，无法施展此术。",
+  "spell.renegadeimmortal.cannot_cast.cooldown": "此术法正在冷却中。",
+  "spell.renegadeimmortal.level": "层数: %d",
+  "spell.renegadeimmortal.qi_cost": "消耗灵气: %d",
+  "spell.renegadeimmortal.cooldown": "冷却: %.1f秒",
+  "spell.renegadeimmortal.required_realm": "需求境界: 第%d境",
+  "spell.renegadeimmortal.category": "流派: %s",
+  "spell.renegadeimmortal.use": "右键施展",
+
+  "spell.renegadeimmortal.restriction.name": "禁制",
+  "spell.renegadeimmortal.restriction.desc": "王林招牌神通。封锁空间，禁锢敌人，布下禁制阵法。",
+
+  "spell.renegadeimmortal.call_wind.name": "唤风",
+  "spell.renegadeimmortal.call_wind.desc": "呼风唤雨，狂风扫荡战场。",
+
+  "spell.renegadeimmortal.summon_rain.name": "唤雨",
+  "spell.renegadeimmortal.summon_rain.desc": "呼风唤雨，治愈友军，雷霆重创敌军。",
+
+  "spell.renegadeimmortal.finger_of_death.name": "指死",
+  "spell.renegadeimmortal.finger_of_death.desc": "一指点出，死气缠绕，按最大生命值百分比造成真实伤害。",
+
+  "spell.renegadeimmortal.karma.name": "因果",
+  "spell.renegadeimmortal.karma.desc": "操控因果律。惩恶扬善。",
+
+  "spell.renegadeimmortal.time_stop.name": "时间静止",
+  "spell.renegadeimmortal.time_stop.desc": "定住区域时间。需引导维持，每秒消耗灵气。",
+
+  "spell.renegadeimmortal.finger_of_death.soul_absorbed": "吸收了 %d 点魂力。",
+
+  "spell.renegadeimmortal.karma.positive": "因果善果！对目标造成 %d 点伤害。",
+  "spell.renegadeimmortal.karma.negative": "因果反噬！自身受到 %d 点伤害。",
+  "spell.renegadeimmortal.karma.established": "因果线已建立：%s。",
+
+  "item.renegadeimmortal.spirit_stone.tooltip": "蕴含 %d 点灵气。右键吸收。",
+  "item.renegadeimmortal.spirit_stone.use": "吸收灵气",
+  "item.renegadeimmortal.spirit_stone.absorbed": "从灵石中吸收了 %d 点灵气。",
+
+  "item.renegadeimmortal.cultivation_manual.name": "%s 修仙心得",
+  "item.renegadeimmortal.cultivation_manual.realm": "传授: %s",
+  "item.renegadeimmortal.cultivation_manual.comprehension": "授予悟道: %d",
+  "item.renegadeimmortal.cultivation_manual.requirement": "需求: %s",
+  "item.renegadeimmortal.cultivation_manual.studied": "研习了《%s》，悟道大增。",
+  "item.renegadeimmortal.cultivation_manual.already_known": "汝已通晓此境界奥义。",
+  "item.renegadeimmortal.cultivation_manual.too_advanced": "此心过于玄奥，以汝目前修为难以参悟。",
+
+  "block.renegadeimmortal.meditation_mat.started": "入定冥想。灵气恢复大幅提升。",
+  "block.renegadeimmortal.meditation_mat.stopped": "出定。",
+
+  "block.renegadeimmortal.spirit_gathering_array.activated": "聚灵阵已启动。",
+  "block.renegadeimmortal.spirit_gathering_array.deactivated": "聚灵阵已关闭。",
+
+  "block.renegadeimmortal.formation_flag.type_0": "阵法类型: 无",
+  "block.renegadeimmortal.formation_flag.type_1": "阵法类型: 聚灵",
+  "block.renegadeimmortal.formation_flag.type_2": "阵法类型: 护阵",
+  "block.renegadeimmortal.formation_flag.type_3": "阵法类型: 困阵",
+  "block.renegadeimmortal.formation_flag.type_4": "阵法类型: 传送",
+  "block.renegadeimmortal.formation_flag.link_start": "右键点击另一面旗帜以连接。",
+  "block.renegadeimmortal.formation_flag.link_cancel": "取消连接。",
+
+  "block.renegadeimmortal.cultivation_chamber": "洞府",
+  "block.renegadeimmortal.cultivation_chamber.enter": "进入洞府闭关。冥想效率提升。",
+  "block.renegadeimmortal.cultivation_chamber.occupied": "此洞府已有人占用。",
+
+  "tribulation.renegadeimmortal.complete": "天劫已渡！上天也认可汝逆天改命之志。",
+
+  "key.renegadeimmortal.meditation": "切换冥想",
+  "key.renegadeimmortal.breakthrough": "尝试破境",
+  "key.renegadeimmortal.cultivation_menu": "打开修仙面板",
+  "key.categories.renegadeimmortal.cultivation": "仙逆 - 修仙",
+
+  "screen.renegadeimmortal.cultivation": "修仙面板",
+
+  "cultivation.renegadeimmortal.comprehension": "悟道: %d",
+  "cultivation.renegadeimmortal.heart_demon": "心魔等级: %d",
+  "cultivation.renegadeimmortal.karma": "因果: %d",
+  "cultivation.renegadeimmortal.tribulations": "渡劫次数: %d",
+  "cultivation.renegadeimmortal.techniques": "已悟神通:"
+}

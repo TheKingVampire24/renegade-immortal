@@ -1,0 +1,61 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/renegade-immortal-mod/issues"
+[[mods]]
+modId="renegadeimmortal"
+version="${file.jarVersion}"
+displayName="Renegade Immortal"
+displayURL="https://github.com/renegade-immortal-mod"
+credits="Based on 'Renegade Immortal' (仙逆) by Er Gen | Mod by Renegade Immortal Mod Team"
+authors="Renegade Immortal Mod Team"
+description='''
+A high-quality Minecraft mod inspired by "Renegade Immortal" (仙逆 / Xian Ni) by Er Gen.
+
+Features:
+• Deep Cultivation System: 6 Realms (Qi Condensation → Foundation Establishment → Core Formation → Nascent Soul → Spirit Severing → Ascension) with 13 stages each
+• Breakthrough Mechanics: Comprehension, Heart Demons, Heavenly Tribulation
+• Wang Lin's Signature Spells: Restriction, Call the Wind, Summon the Rain, Finger of Death, Karma, Time
+• Artifact & Soul Weapon System: Refining, Artifact Spirits, Soul Binding
+• Karma & Fate System: Cause/Effect, Fate Threads, Heaven's Will
+• Immortal's Cave: Personal dimension, Formation Arrays, Spirit Gathering
+• High-Quality Animations: GeckoLib-powered entities, spell effects, cultivation auras
+
+Join Wang Lin's path of defiance against the heavens!
+'''
+logoFile="renegadeimmortal_logo.png"
+
+[[dependencies.renegadeimmortal]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.renegadeimmortal]]
+modId="geckolib"
+mandatory=false
+versionRange="[4.2,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.renegadeimmortal]]
+modId="curios"
+mandatory=false
+versionRange="[5.4,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.renegadeimmortal]]
+modId="jei"
+mandatory=false
+versionRange="[15,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.renegadeimmortal]]
+modId="patchouli"
+mandatory=false
+versionRange="[79,)"
+ordering="AFTER"
+side="BOTH"

@@ -1,0 +1,153 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.flying_sword",
+        "texture_width": 64,
+        "texture_height": 64,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [0, 0, 0]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [0, 0, 0],
+          "cubes": [],
+          "children": ["hilt", "blade", "guard", "pommel", "glow_effect"]
+        },
+        {
+          "name": "hilt",
+          "parent": "root",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-0.5, -8, -0.5],
+              "size": [1, 8, 1],
+              "uv": [0, 0],
+              "inflate": 0
+            },
+            {
+              "origin": [-1.5, -8, -1.5],
+              "size": [3, 2, 3],
+              "uv": [12, 0],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "guard",
+          "parent": "hilt",
+          "pivot": [0, -8, 0],
+          "cubes": [
+            {
+              "origin": [-4, -1, -4],
+              "size": [8, 2, 8],
+              "uv": [0, 12],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "blade",
+          "parent": "guard",
+          "pivot": [0, -1, 0],
+          "cubes": [
+            {
+              "origin": [-1, -40, -0.5],
+              "size": [2, 40, 1],
+              "uv": [0, 24],
+              "inflate": 0
+            },
+            {
+              "origin": [-0.5, -38, -1],
+              "size": [1, 36, 2],
+              "uv": [10, 24],
+              "inflate": 0
+            }
+          ],
+          "children": ["blade_tip", "rune_1", "rune_2", "rune_3"]
+        },
+        {
+          "name": "blade_tip",
+          "parent": "blade",
+          "pivot": [0, -40, 0],
+          "cubes": [
+            {
+              "origin": [-1.5, -4, -1.5],
+              "size": [3, 4, 3],
+              "uv": [20, 24],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "rune_1",
+          "parent": "blade",
+          "pivot": [0, -30, 0],
+          "cubes": [
+            {
+              "origin": [-2, -0.5, -2],
+              "size": [4, 1, 4],
+              "uv": [36, 24],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "rune_2",
+          "parent": "blade",
+          "pivot": [0, -20, 0],
+          "cubes": [
+            {
+              "origin": [-2, -0.5, -2],
+              "size": [4, 1, 4],
+              "uv": [36, 24],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "rune_3",
+          "parent": "blade",
+          "pivot": [0, -10, 0],
+          "cubes": [
+            {
+              "origin": [-2, -0.5, -2],
+              "size": [4, 1, 4],
+              "uv": [36, 24],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "pommel",
+          "parent": "hilt",
+          "pivot": [0, 0, 0],
+          "cubes": [
+            {
+              "origin": [-1, 0, -1],
+              "size": [2, 2, 2],
+              "uv": [0, 18],
+              "inflate": 0
+            }
+          ]
+        },
+        {
+          "name": "glow_effect",
+          "parent": "blade",
+          "pivot": [0, -20, 0],
+          "cubes": [
+            {
+              "origin": [-3, -15, -3],
+              "size": [6, 30, 6],
+              "uv": [48, 0],
+              "inflate": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
